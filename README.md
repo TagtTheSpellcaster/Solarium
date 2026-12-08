@@ -1,4 +1,4 @@
-# Solarium — Machina N° 028 (VERSIONE 1.0)
+# Solarium — Machina N° 028 (V1.0)
 
 Storia, lettura e realizzazione della meridiana. File HTML singolo, senza CDN, senza cookie; localStorage solo per esercizi risolti e per i campi della scheda Realizzazione (in try/catch).
 
