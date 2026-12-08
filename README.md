@@ -9,6 +9,9 @@ Storia, lettura e realizzazione della meridiana. File HTML singolo, senza CDN, s
 [![Code License](https://img.shields.io/badge/code%20license-GPL--3.0--or--later-blue)](https://www.gnu.org/licenses/gpl-3.0.html)
 [![Content License](https://img.shields.io/badge/content%20license-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)
 
+
+[Puoi usarla qui](https://tagtthespellcaster.github.io/Solarium/)
+
 ## Schede:
 1. Presentazione (3)
 2. Storia (6)
