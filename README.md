@@ -2,7 +2,13 @@
 
 Storia, lettura e realizzazione della meridiana. File HTML singolo, senza CDN, senza cookie; localStorage solo per esercizi risolti e per i campi della scheda Realizzazione (in try/catch).
 
-Schede: 1 Presentazione (3) · 2 Storia (6) · 3 Le parti (8: piano; gnomone, stilo e punta; perché lo stilo è inclinato e verso dove, con sezione nord-sud e animazione del piano stilo-Sole parallelo all'asse terrestre; linee orarie; curve di declinazione; ombra; orizzontale o verticale con ore di illuminazione calcolate; ora civile) · 4 Dimostrazione (11 passi) · 5 Esercitazione di **lettura** (9 esercizi) · 6 **Realizzazione** (sotto-app, al posto dell'uso libero: eccezione richiesta solo per questa app). JPL = Jet Propulsion Laboratory della NASA. Il numero 028 segue il 027 dell'Astrarium; non è stato indicato esplicitamente.
+Schede:
+1. Presentazione (3)
+2. Storia (6)
+3. Le parti (8: piano; gnomone, stilo e punta; perché lo stilo è inclinato e verso dove, con sezione nord-sud e animazione del piano stilo-Sole parallelo all'asse terrestre; linee orarie; curve di declinazione; ombra; orizzontale o verticale con ore di illuminazione calcolate; ora civile)
+4. Dimostrazione (11 passi)
+5. Esercitazione di **lettura** (9 esercizi)
+6. **Realizzazione**. Realizza una meridiana tutta tua. Calcola la tua posizione (scegli fra una delle città presenti nel codice oppure inserisci la tua posizione prendendola da Google Maps), scegli se creare una meridiana orizzontale o verticale, scegli un motto da applicare sulla meridiana e scarica il file SVG in grandezza 1:1 da stampare. Potrai poi riportarlo su una tavola e posarlo a terra o appenderlo al muro per la tua personale meridiana. 
 
 ## Modello
 - Geometria vettoriale 3D (Est, Nord, Alto): Sole con angolo orario H e declinazione δ; piano orizzontale o verticale con declinazione d (positiva verso ovest); stilo polare parallelo all'asse terrestre dalla parte rivolta al muro. Le linee orarie sono la proiezione dell'ombra dello stilo (tutte passano dal piede O); le curve di declinazione sono l'ombra della punta (21 giu, equinozi, 21 dic, δ = ±23,44°).
@@ -23,15 +29,6 @@ Schede: 1 Presentazione (3) · 2 Storia (6) · 3 Le parti (8: piano; gnomone, st
 - Regola ora legale 2026: 29 mar sì, 25 ott no.
 - Declinazione del muro da due punti: linea E-O → d = 0°; linea NE-SO → d = −45,3° (muro a sud-est), come atteso.
 - Tutti i percorsi giusti e sbagliati di l1–l9 provati; nessuno scorrimento orizzontale a 390, 768, 1024, 1366, 1920 px; nessun errore JS.
-
-## Non verificato
-- Animazione dello stilo: schema didattico (Terra e distanze non in scala); controllata in Chromium a 390 e 1366 px, senza errori JS né scorrimento orizzontale; rispetta «prefers-reduced-motion» (parte in pausa).
-- Procedura di Google Maps (clic destro per le coordinate, tocco prolungato su telefono, vista satellite 2D): descritta senza poterla provare; i menu possono cambiare.
-- Coordinate di Lucca (λ), Milano, Torino, Roma, Napoli, Palermo: non verificate su fonte; latitudine di Lucca (43,84° N) fornita dall'utente.
-- Storia e terminologia: da Wikipedia «Sundial» e «History of sundials»; molte attribuzioni antiche sono marcate incerte dalle pagine stesse (Anassimandro, tipi greci, Biancani, origine dello stilo polare) e sono riportate come tali. Non ci sono altre fonti.
-- Motti: elenco da «List of sundial mottos» (Wikipedia, 39 motti; ne uso 33); attribuzioni solo quelle date dalla pagina (Orazio per «Pulvis et umbra sumus», Marziale per «Nobis pereunt et imputantur»); traduzioni italiane non verificate da un latinista. Non è verificato che il motto sia effettivamente d'uso tradizionale come sul piano storico.
-- Il disegno non include equazione del tempo, analemma né ora legale nelle curve; nessuna meridiana verticale con pareti rivolte a nord; latitudine 0–70° N; precisione dell'ora: pochi minuti. Non adatta a emisfero australe.
-- Tocco reale, Safari e Firefox; screen reader; stampa reale dell'SVG.
 
 Fonti: Wikipedia «Sundial», «History of sundials» e «List of sundial mottos»; JPL «Approximate Positions of the Planets».
 
