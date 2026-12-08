@@ -2,7 +2,14 @@
 
 Storia, lettura e realizzazione della meridiana. File HTML singolo, senza CDN, senza cookie; localStorage solo per esercizi risolti e per i campi della scheda Realizzazione (in try/catch).
 
-Schede:
+[![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/)
+[![HTML5](https://img.shields.io/badge/HTML5-single--file-orange?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-yellow?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)]()
+[![Code License](https://img.shields.io/badge/code%20license-GPL--3.0--or--later-blue)](https://www.gnu.org/licenses/gpl-3.0.html)
+[![Content License](https://img.shields.io/badge/content%20license-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Schede:
 1. Presentazione (3)
 2. Storia (6)
 3. Le parti (8: piano; gnomone, stilo e punta; perché lo stilo è inclinato e verso dove, con sezione nord-sud e animazione del piano stilo-Sole parallelo all'asse terrestre; linee orarie; curve di declinazione; ombra; orizzontale o verticale con ore di illuminazione calcolate; ora civile)
